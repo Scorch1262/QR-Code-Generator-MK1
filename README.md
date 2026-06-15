@@ -6,6 +6,6 @@ Python Programm oder .exe starten
 - QR-Code wird als .svg Datei neben der .exe abgelegt
 
 
-Ansicht der eingestellten Graphen
+Fensteransicht
 ![Ansicht](Bilder/Unbenannt.PNG)
 
