@@ -7,4 +7,5 @@ Python Programm oder .exe starten
 
 
 Ansicht der eingestellten Graphen
-![Ansicht](Bilder/Unbenannt.png)
+![Ansicht](Bilder/Unbenannt.PNG)
+
