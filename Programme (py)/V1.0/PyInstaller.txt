@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --name "QR-Generator" qr_generator.py

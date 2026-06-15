@@ -1,0 +1,13 @@
+Software Release: 
+
+ Funktionen (Software V1.1) [F]:
+- Erzeugen eines Fensters (Dunkel Grau)
+ - Eingabefeld für Text
+- Erzeugen eines QR-Codes als SVG Datei 
+- Minimale Größe des QR-Codes
+
+
+ Funktionen (Software V1.0) [F]:
+- Erzeugen eines Fensters (Dunkel Grau)
+ - Eingabefeld für Text
+- Erzeugen eines QR-Codes als SVG Datei 
